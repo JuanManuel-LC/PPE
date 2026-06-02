@@ -1,0 +1,16 @@
+{
+    "model_file": "C:\\Users\\Juan\\ProyectoEPP\\Artifacts\\best_ppe_model.pt",
+    "num_classes": 6,
+    "class_names": [
+        "helmet",
+        "goggles",
+        "gloves",
+        "boots",
+        "vest",
+        "person"
+    ],
+    "imgsz": 640,
+    "epochs_trained": 80,
+    "dataset_path": "C:\\Users\\Juan\\ProyectoEPP\\data_filtered_pos",
+    "best_weights_source": "C:\\Users\\Juan\\ProyectoEPP\\Artifacts\\ppe_yolo6\\weights\\best.pt"
+}

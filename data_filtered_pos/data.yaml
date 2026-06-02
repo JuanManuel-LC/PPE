@@ -1,0 +1,12 @@
+path: C:\Users\Juan\ProyectoEPP\data_filtered_pos
+train: images/train
+val: images/val
+test: images/test
+nc: 6
+names:
+- helmet
+- goggles
+- gloves
+- boots
+- vest
+- person
